@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>novel</title>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+
+      <style>
+        *{ box-sizing: border-box; }
+
+    body{
+        font-family: arial;
+        margin: 0;
+     }
+
+    header{
+        padding: 60px;
+        text-align: center;
+        background:powderblue;
+        color: white;
+    }
+    
+    .navbar{
+        display: flex;
+        background-color: lightsteelblue;
+    }
+
+    .navbar a{
+        color: white;
+        padding: 14px 20px;
+        text-decoration: none;
+        text-align: center;
+    }
+
+    .navbar a:hover{
+        background-color: paleturquoise;
+        color: black;
+    }
+
+    .container{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .kiri{
+        flex: 25%;
+        background-color: aliceblue;
+        padding: 20px;
+    }
+
+    .kanan{
+        flex:25%;
+        background-color: aliceblue;
+        padding: 20px;
+    }
+
+    .main{
+        width: 50%;
+        background-color: white;
+        padding: 20px;
+    }
+
+    .fakeimg{
+        background-color: lightblue;
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+        color: white;
+    }
+
+    footer{
+        padding: 20px;
+        text-align: center;
+        background: lightblue ;
+    }
+
+    @media screen and (
+         max-width:700px){
+        .container,.navbar{
+            flex-direction: column;
+        }
+    }
+
+      </style>
+    </head>
+    <body>
+        <header>
+        
+            <h1>NOVEL</h1>
+            <p>Dunia <b> Imajinasi </b> Tanpa Batas</p>
+        </header>
+    
+    <div class="navbar">
+        <a href="#">beranda</a>
+        <a href="#">perpustakaan</a>
+        <a href="#">koleksi</a>
+        <a href="#">pencarian</a>
+    </div>
+
+    <!--container-->
+    <div class="container">
+
+        <!--kiri-->
+        <div class="kiri">
+            <h2>tentang</h2>
+            <h5>novel</h5>
+
+            <img src="foto4.jpg" alt="header" style="max-width: 100%; height: 50%;">
+
+            <div class="fakeimg" style="height: 200px;">image </div>
+            </div>
+  
+        <!--konten utama-->
+        <div class="main">
+            <h2>novel</h2>
+            <h5>sumedang,24 november 2026</h5>
+
+            <div class="fakeimg" style="height: 200px;">image </div>
+   
+    <p>Penuh cerita dan imajinasi</p>
+
+            <h2>cerpen</h2>
+            <h5>cerita pendek yang penuh makna, emosi, dan imajinasi</h5>
+
+            <img src="foto2.jpg" alt="header" style="max-width: 100%; height: 50%;">
+
+        <div class="fakeimg" style="height: 200px;">image </div>
+            
+            <P>satu halaman, sejuta cerita</P>
+         
+        </div>
+        <!--kiri-->
+        <div class="kanan">
+            <h2>tentang</h2>
+            <h5>novel</h5>
+
+            <img src="foto5.jpg" alt="header" style="max-width: 100%; height: 50%;">
+
+
+        <div class="fakeimg" style="height: 200px;">image </div>
+       </div>  
+    </div> 
+
+    <!--footer-->
+    <footer>
+         &copy;2026.novel. all right reserved.
+    </footer>
+    </body>
+</html>
